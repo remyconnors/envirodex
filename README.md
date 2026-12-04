@@ -1,12 +1,10 @@
 # Envirodex
 
-A field log for the animals, plants and minerals you find. Each kind of thing gets
+A field log for the animals, plants and minerals I come across. Each kind of thing gets
 one **dex entry**, and every time you see it you add a **sighting** with the date,
 GPS location, a photo and notes.
 
-It's a plain web app with no build step and no server of its own. Your dex is stored
-in [Supabase](https://supabase.com) (a hosted database, sign-in and file storage), so the
-same dex appears on every device you sign in on. Logging and viewing need a connection.
+Envirodex is a plain serverless web app. All data is stored securely in a [Supabase](https://supabase.com) database. 
 
 ## Screens
 
@@ -21,35 +19,6 @@ same dex appears on every device you sign in on. Logging and viewing need a conn
 
 Tap any sighting on an entry page to edit or delete it. Use **Edit entry** at the
 bottom of the page to rename, recategorize or delete a whole entry.
-
-## Getting it onto your phone
-
-GPS and installing need the page served over **HTTPS**, so the easiest path is free
-static hosting.
-
-**GitHub Pages**
-1. Push this folder to a GitHub repository.
-2. Repository **Settings → Pages → Deploy from a branch → main / root**.
-3. Open `https://<your-username>.github.io/<repo-name>/` on your phone.
-
-**Netlify Drop** (no account setup beyond signing in)
-1. Go to https://app.netlify.com/drop.
-2. Drag this whole folder onto the page and open the URL it gives you.
-
-**Then install it**
-- **iPhone:** open the link in Safari, tap **Share → Add to Home Screen**.
-- **Android:** open in Chrome, tap **⋮ → Install app**.
-
-## Running it on your computer
-
-It must be served over http (opening `index.html` directly won't work). This Mac
-has Ruby built in:
-
-```bash
-cd ~/Desktop/Envirodex && ruby -run -e httpd . -p 8765
-```
-
-Then open http://localhost:8765.
 
 ## Your data
 
